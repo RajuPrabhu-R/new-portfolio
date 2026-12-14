@@ -45,7 +45,7 @@ const projects = [
     description:
       "A modern next-generation banking landing experience engineered with React, SASS UI architecture, and Tailwind CSS for ultra-fast responsiveness and sharp visual hierarchy.",
     tags: ["React", "Tailwind CSS", "SASS UI", "Responsive"],
-    image: "/projects/Project.1.png",
+    image: "/projects/hoobank.png",
     liveUrl: "https://project-hoobook.vercel.app/",
     featured: true,
   },
@@ -78,7 +78,7 @@ const projects = [
   {
     id: "recipe-landing",
     index: "04",
-    category: "Editorial Web",
+    category: "Apps",
     year: "2026",
     title: "Malaysia Recipe Landing Page",
     description:
@@ -112,6 +112,19 @@ const projects = [
     tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
     image: "/projects/hotel-landing.png",
     liveUrl: "https://restarunt-awwward-style.vercel.app/",
+    featured: false,
+  },
+  {
+    id: "premotio-landing",
+    index: "07",
+    category: "Editorial Web",
+    year: "2026",
+    title: "Hotel landing Page Like Awwwards",
+    description:
+      "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
+    tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
+    image: "/projects/premotio.png",
+    liveUrl: "https://new-landingpage-nu.vercel.app/",
     featured: false,
   },
 ];
