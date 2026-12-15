@@ -76,8 +76,21 @@ const projects = [
     featured: false,
   },
   {
-    id: "ozora-zylife",
+    id: "meditation-landing",
     index: "04",
+    category: "Editorial website",
+    year: "2024",
+    title: "Meditation Landing Page",
+    description:
+      "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
+    tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
+    image: "/projects/meditation-landing-page.png",
+    liveUrl: "https://rajuprabhu-r.github.io/Recipe-Landing-page/",
+    featured: false,
+  },
+  {
+    id: "ozora-zylife",
+    index: "05",
     category: "Editorial website",
     year: "2026",
     title: "Ozora Zylife Clone website",
@@ -89,8 +102,8 @@ const projects = [
     featured: false,
   },
   {
-    id: "recipe-landing",
-    index: "05",
+    id: "malaysia-recipe-landing",
+    index: "06",
     category: "Editorial website",
     year: "2026",
     title: "Malaysia Recipe Landing Page",
@@ -103,7 +116,7 @@ const projects = [
   },
   {
     id: "gaming-landing",
-    index: "06",
+    index: "07",
     category: "Editorial website",
     year: "2026",
     title: "Gaming Site Like Awwwards",
@@ -116,7 +129,7 @@ const projects = [
   },
   {
     id: "hotel-landing",
-    index: "07",
+    index: "08",
     category: "Editorial website",
     year: "2026",
     title: "Hotel landing Page Like Awwwards",
@@ -129,7 +142,7 @@ const projects = [
   },
   {
     id: "premotio-landing",
-    index: "08",
+    index: "09",
     category: "Editorial website",
     year: "2026",
     title: "Hotel landing Page Like Awwwards",
