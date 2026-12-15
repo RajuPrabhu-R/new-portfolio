@@ -31,27 +31,14 @@ const words = [
 const counterItems = [
   { value: 1, suffix: "+", label: "Years of Experience", code: "EXP" },
   { value: 10, suffix: "+", label: "Completed Projects", code: "PRJ" },
-  { value: 60, suffix: "FPS", label: "WebGL & Motion Target", code: "GPU" },
+  { value: 60, suffix: "FPS", label: "websiteGL & Motion Target", code: "GPU" },
   { value: 100, suffix: "%", label: "Craft & Detail Focus", code: "QLT" },
 ];
 
 const projects = [
   {
-    id: "hoobank",
-    index: "01",
-    category: "Fintech Interface",
-    year: "2024 - 2025",
-    title: "Project HooBank",
-    description:
-      "A modern next-generation banking landing experience engineered with React, SASS UI architecture, and Tailwind CSS for ultra-fast responsiveness and sharp visual hierarchy.",
-    tags: ["React", "Tailwind CSS", "SASS UI", "Responsive"],
-    image: "/projects/hoobank.png",
-    liveUrl: "https://project-hoobook.vercel.app/",
-    featured: true,
-  },
-  {
     id: "moviemania",
-    index: "02",
+    index: "01",
     category: "Entertainment App",
     year: "2024",
     title: "MovieMania",
@@ -63,9 +50,22 @@ const projects = [
     featured: false,
   },
   {
+    id: "hoobank",
+    index: "02",
+    category: "Fintech Interface",
+    year: "2024 - 2025",
+    title: "Project HooBank",
+    description:
+      "A modern next-generation banking landing experience engineered with React, SASS UI architecture, and Tailwind CSS for ultra-fast responsiveness and sharp visual hierarchy.",
+    tags: ["React", "Tailwind CSS", "SASS UI", "Responsive"],
+    image: "/projects/hoobank.png",
+    liveUrl: "https://project-hoobook.vercel.app/",
+    featured: true,
+  },
+  {
     id: "recipe-landing",
     index: "03",
-    category: "Editorial Web",
+    category: "Editorial website",
     year: "2024",
     title: "Recipe Landing Page",
     description:
@@ -76,22 +76,35 @@ const projects = [
     featured: false,
   },
   {
-    id: "recipe-landing",
+    id: "ozora-zylife",
     index: "04",
-    category: "Apps",
+    category: "Editorial website",
+    year: "2026",
+    title: "Ozora Zylife Clone websitesite",
+    description:
+      "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
+    tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
+    image: "/projects/ozora-zylife.png",
+    liveUrl: "https://rajuprabhu-r.github.io/Recipe-Landing-page/",
+    featured: false,
+  },
+  {
+    id: "recipe-landing",
+    index: "05",
+    category: "Editorial website",
     year: "2026",
     title: "Malaysia Recipe Landing Page",
     description:
       "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
     tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
     image: "/projects/malaysia-website.png",
-    liveUrl: "https://malaysia-recipe-web-1.vercel.app/",
+    liveUrl: "https://malaysia-recipe-website-1.vercel.app/",
     featured: false,
   },
   {
     id: "gaming-landing",
-    index: "05",
-    category: "Editorial Web",
+    index: "06",
+    category: "Editorial website",
     year: "2026",
     title: "Gaming Site Like Awwwards",
     description:
@@ -103,8 +116,8 @@ const projects = [
   },
   {
     id: "hotel-landing",
-    index: "06",
-    category: "Editorial Web",
+    index: "07",
+    category: "Editorial website",
     year: "2026",
     title: "Hotel landing Page Like Awwwards",
     description:
@@ -116,8 +129,8 @@ const projects = [
   },
   {
     id: "premotio-landing",
-    index: "07",
-    category: "Editorial Web",
+    index: "08",
+    category: "Editorial website",
     year: "2026",
     title: "Hotel landing Page Like Awwwards",
     description:
@@ -204,7 +217,7 @@ const techStackIcons = [
   {
     index: "03",
     name: "Interactive",
-    role: "WebGL & Motion Choreography",
+    role: "websiteGL & Motion Choreography",
     modelPath: "/models/three.js-transformed.glb",
     scale: 0.05,
     rotation: [0, 0, 0],
@@ -232,31 +245,31 @@ const expCards = [
     responsibilities: [
       "Developed and maintained user-facing features for the Hostinger website.",
       "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+      "Optimized website applications for maximum speed and scalability.",
     ],
   },
   {
     review:
-      "Raju's contributions to Docker's web applications have been outstanding. He approaches challenges with a sharp problem-solving mindset.",
+      "Raju's contributions to Docker's website applications have been outstanding. He approaches challenges with a sharp problem-solving mindset.",
     imgPath: "/images/exp2.png",
     logoPath: "/images/logo2.png",
-    title: "Front-End Developer",
+    title: "Front-End Developer intern",
     date: "June 2020 — December 2023",
     responsibilities: [
-      "Led the development of Docker's web applications, focusing on scalability.",
+      "Led the development of Docker's website applications, focusing on scalability.",
       "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
       "Contributed to open-source projects that were used within the Docker ecosystem.",
     ],
   },
   {
     review:
-      "Raju's work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & met our product goals.",
+      "Raju's work on Marcello-Tech website app brought a high level of quality and efficiency. He delivered solutions that enhanced our website experience & met our product goals.",
     imgPath: "/images/exp3.png",
     logoPath: "/images/logo4.png",
-    title: "React Native Developer",
+    title: "website development internship",
     date: "March 2019 — May 2020",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
+      "Built cross-platform website apps using React Native, integrating with Appwrite's backend services.",
       "Improved app performance and user experience through code optimization and testing.",
       "Coordinated with the product team to implement features based on feedback.",
     ],
@@ -283,7 +296,7 @@ const marqueeSkills = [
   "INTERACTIVE 3D",
   "TAILWIND CSS",
   "CREATIVE FRONTEND",
-  "WEBGL SHADERS",
+  "websiteGL SHADERS",
   "UI ARCHITECTURE",
 ];
 
