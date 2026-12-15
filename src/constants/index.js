@@ -37,21 +37,8 @@ const counterItems = [
 
 const projects = [
   {
-    id: "moviemania",
-    index: "01",
-    category: "Entertainment App",
-    year: "2024",
-    title: "MovieMania",
-    description:
-      "A dynamic cinema discovery platform built with React and the TMDB API, featuring instant search, curated trending feeds, and rich film detail views.",
-    tags: ["React", "TailwindCss" , "TMDB API", "REST", "Dynamic UI"],
-    image: "/projects/moviemania-App2.png",
-    liveUrl: "https://moviemania-swart.vercel.app/",
-    featured: false,
-  },
-  {
     id: "hoobank",
-    index: "02",
+    index: "01",
     category: "Fintech Interface",
     year: "2024 - 2025",
     title: "Project HooBank",
@@ -61,6 +48,19 @@ const projects = [
     image: "/projects/hoobank.png",
     liveUrl: "https://project-hoobook.vercel.app/",
     featured: true,
+  },
+  {
+    id: "moviemania",
+    index: "02",
+    category: "Entertainment App",
+    year: "2024",
+    title: "MovieMania",
+    description:
+      "A dynamic cinema discovery platform built with React and the TMDB API, featuring instant search, curated trending feeds, and rich film detail views.",
+    tags: ["React", "TailwindCss" , "TMDB API", "REST", "Dynamic UI"],
+    image: "/projects/moviemania-App2.png",
+    liveUrl: "https://moviemania-swart.vercel.app/",
+    featured: false,
   },
   {
     id: "recipe-landing",
@@ -80,12 +80,12 @@ const projects = [
     index: "04",
     category: "Editorial website",
     year: "2026",
-    title: "Ozora Zylife Clone websitesite",
+    title: "Ozora Zylife Clone website",
     description:
       "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
     tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
     image: "/projects/ozora-zylife.png",
-    liveUrl: "https://rajuprabhu-r.github.io/Recipe-Landing-page/",
+    liveUrl: "https://ozora-zylife-clone-j4yy.vercel.app/",
     featured: false,
   },
   {
