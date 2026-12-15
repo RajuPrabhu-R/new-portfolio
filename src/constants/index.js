@@ -98,7 +98,7 @@ const projects = [
       "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
     tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
     image: "/projects/malaysia-website.png",
-    liveUrl: "https://malaysia-recipe-website-1.vercel.app/",
+    liveUrl: "https://malaysia-recipe-web-1.vercel.app/",
     featured: false,
   },
   {
