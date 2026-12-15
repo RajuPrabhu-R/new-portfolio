@@ -58,8 +58,8 @@ const Hero = ({ ready = true }) => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center min-h-[72vh]">
           {/* Left Editorial Column */}
           <div className="lg:col-span-7 flex flex-col gap-6">
-            <div className="hero-stagger inline-flex items-center gap-3 w-fit px-4 py-1.5 rounded-full border border-white/12 bg-white/[0.03] backdrop-blur-md">
-              <span className="size-2 rounded-full bg-[#d4ff3f]" />
+            <div className="hero-stagger inline-flex items-center gap-3 w-fit px-4 py-1.5 bg-white/[0.03] backdrop-blur-md">
+              {/* <span className="size-2 rounded-full bg-[#d4ff3f]" /> */}
               <span className="font-mono-tech text-[11px] uppercase tracking-[0.22em] text-[#f2efe9]/85">
                 Creative Frontend &amp; Interactive 3D Developer
               </span>

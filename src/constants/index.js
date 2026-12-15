@@ -84,8 +84,8 @@ const projects = [
     description:
       "An editorial culinary showcase built from the ground up with clean front-end semantics, expressive imagery framing, and responsive rhythm across viewports.",
     tags: ["HTML5", "Modern CSS", "Front-End", "UI Craft"],
-    image: "/projects/malaysia-recipe.png",
-    liveUrl: "https://rajuprabhu-r.github.io/awwward-restaurant-landing-page/",
+    image: "/projects/malaysia-website.png",
+    liveUrl: "https://malaysia-recipe-web-1.vercel.app/",
     featured: false,
   },
   {
@@ -185,7 +185,7 @@ const techStackImgs = [
 const techStackIcons = [
   {
     index: "01",
-    name: "React Developer",
+    name: "React",
     role: "UI Architecture & State",
     modelPath: "/models/react_logo-transformed.glb",
     scale: 1,
@@ -194,16 +194,16 @@ const techStackIcons = [
   },
   {
     index: "02",
-    name: "JavaScript Developer",
+    name: "JavaScript",
     role: "Core Logic & Async Systems",
     modelType: "javascript",
     scale: 1,
     rotation: [0.12, -0.28, 0],
-    tags: ["ES2024+", "DOM & Events", "Async / APIs"],
+    tags: [ "DOM & Events", "Async / APIs"], /* "ES2024+", */
   },
   {
     index: "03",
-    name: "Interactive Developer",
+    name: "Interactive",
     role: "WebGL & Motion Choreography",
     modelPath: "/models/three.js-transformed.glb",
     scale: 0.05,
