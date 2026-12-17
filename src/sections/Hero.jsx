@@ -60,9 +60,9 @@ const Hero = ({ ready = true }) => {
           <div className="lg:col-span-7 flex flex-col gap-6">
             <div className="hero-stagger inline-flex items-center gap-3 w-fit px-4 py-1.5 bg-white/[0.03] backdrop-blur-md">
               {/* <span className="size-2 rounded-full bg-[#d4ff3f]" /> */}
-              <span className="font-mono-tech text-[11px] uppercase tracking-[0.22em] text-[#f2efe9]/85">
+              {/* <span className="font-mono-tech text-[11px] uppercase tracking-[0.22em] text-[#f2efe9]/85">
                 Creative Frontend &amp; Interactive 3D Developer
-              </span>
+              </span> */}
             </div>
 
             <div className="hero-stagger">
@@ -154,11 +154,11 @@ const Hero = ({ ready = true }) => {
               {/* Corner HUD metadata */}
               <div className="pointer-events-none absolute top-4 left-4 right-4 z-20 flex items-center justify-between">
                 <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-white/10 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#f2efe9]/85">
-                  WEBGL STUDIO // 01
+                  WEBGL STUDIO
                 </span>
-                <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-[#d4ff3f]/30 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#d4ff3f]">
+                {/* <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-[#d4ff3f]/30 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#d4ff3f]">
                   Drag to Orbit
-                </span>
+                </span> */}
               </div>
 
               {/* 3D Canvas */}
@@ -167,10 +167,10 @@ const Hero = ({ ready = true }) => {
               </div>
 
               {/* Bottom corner telemetry */}
-              <div className="pointer-events-none absolute bottom-4 left-4 right-4 z-20 flex items-center justify-between font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#8e8d8a]">
+              {/* <div className="pointer-events-none absolute bottom-4 left-4 right-4 z-20 flex items-center justify-between font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#8e8d8a]">
                 <span>R3F • THREE.JS</span>
                 <span>INTERACTIVE SCENE</span>
-              </div>
+              </div> */}
 
               <div
                 aria-hidden="true"

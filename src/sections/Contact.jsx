@@ -198,11 +198,11 @@ const Contact = () => {
           >
             <div className="pointer-events-none absolute top-4 left-4 right-4 z-20 flex items-center justify-between">
               <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-white/10 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#f2efe9]/85">
-                3D WORKSPACE // INTERACTIVE
+                3D WORKSPACE INTERACTIVE
               </span>
-              <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-[#d4ff3f]/30 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#d4ff3f]">
+              {/* <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-[#d4ff3f]/30 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-[#d4ff3f]">
                 Drag to Rotate
-              </span>
+              </span> */}
             </div>
 
             <div className="w-full h-full cursor-grab active:cursor-grabbing">
